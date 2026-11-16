@@ -1,2 +1,3 @@
 Welcome to the pitchframe-baseball-lab wiki!
-ttps://bddgtw-tw.github.io/pitchframe-baseball-lab/
+https://bddgtw-tw.github.io/pitchframe-baseball-lab/
+[[text](url)](https://bddgtw-tw.github.io/pitchframe-baseball-lab/)
